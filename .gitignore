@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+luna_ai/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Model cache (IMPORTANT - models are huge!)
+.cache/
+*.bin
+*.safetensors
+*.gguf
+*.pth
+model_cache/
+
+# Data files
+*.csv
+checkpoint_*.csv
+luna_ai_qa_dataset_complete.csv
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hugging Face cache
+.huggingface/
